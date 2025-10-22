@@ -1,0 +1,1645 @@
+:root{
+  --primary-color:#C5D9F0;
+  --terciario-color:#343460;
+  --secundario-color:#e9337f;
+}
+@font-face{
+  font-family:'PoppinsL';
+  font-style:normal;
+  font-weight:900;
+  src:url(Poppins-Light.ttf) format("truetype");
+}
+@font-face{
+  font-family:'PoppinsR';
+  font-style:normal;
+  font-weight:900;
+  src:url(Poppins-Regular.ttf) format("truetype");
+}
+@font-face{
+  font-family:'PoppinsSB';
+  font-style:normal;
+  font-weight:900;
+  src:url(Poppins-SemiBold.ttf) format("truetype");
+}
+@font-face{
+  font-family:'PoppinsB';
+  font-style:normal;
+  font-weight:900;
+  src:url(Poppins-Bold.ttf) format("truetype");
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body,html{
+  height:100%;
+  font-family:'PoppinsR',sans-serif;
+  scroll-behavior:smooth;
+  overflow-x:hidden;
+}
+/***  CONTENEDOR GENERAL     **/
+.custom-container {
+  width: 100%;
+  /*max-width: 1920px;*/
+  margin: auto; /* Centra el contenido */
+  background-color: white; /* Asegura que el contenido esté sobre fondo blanco */
+}
+.custom-container-interno {
+  width: 65%;
+  border: 0px solid #000;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+@media (max-width: 1366px) {
+  .custom-container {
+    width: 100%; /* Para móviles, que use más espacio */
+    padding: 1rem;
+    max-width: 1366px; /* Evita que sea demasiado ancho en monitores grandes */
+  }
+  .custom-container-interno {
+    width: 90%;
+    border: 0px solid #000;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media (max-width: 1600px) {
+  .custom-container-interno {
+    width: 90%;
+    border: 0px solid #000;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+h2 {
+  margin: 0; /* Elimina márgenes extra */
+  color: var(--secundario-color) !important;
+  font-size: 1.8rem;
+  letter-spacing: 0px;
+  font-family: 'PoppinsSB';
+}
+h3 {
+  margin: 0 20px 10px 0px;
+  color: var(--secundario-color) !important;
+  font-size: 2.5rem;
+  letter-spacing: -2px;
+  font-family: 'PoppinsSB';
+}
+h4 {
+  margin: 0 20px 10px 0px;
+  font-size: 1.6rem;
+  letter-spacing: 0px;
+  font-family: 'PoppinsB';
+  color: #343460;
+}
+@media (max-width: 768px) {
+  h2 {
+    font-size: 1.2rem;
+  }
+}
+.espacioTop{
+  margin-top:90px;
+}
+.separadormenuI,
+.separadormenuAg,
+.separadormenuB,
+.separadormenuT,
+.separadormenuD{
+  scroll-margin-top:120px!important;
+}
+.separadormenuE{
+  scroll-margin-top:400px!important;
+}
+
+/***************************/
+/* ESRTILOS BANNER Y MENU */
+.custom-navbar{
+  background-color:white;
+  padding:15px 10px;
+  border-bottom:none!important;
+}
+
+/* Clase específica para el logo del navbar */
+.logo-iess {
+  max-width: 6  0% !important;
+  
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.logo-iess:hover {
+  transform: scale(1.05);
+}
+
+/* Aplicar estilos del logo al navbar-brand img */
+.navbar-brand img {
+  max-width: 90px;
+  max-height: 90px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.navbar-brand img:hover {
+  transform: scale(1.05);
+}
+
+/* Estilos para móviles - ocultar logo y ajustar menú */
+@media (max-width:767px){
+  .custom-navbar .navbar-brand{
+    display:none!important;
+  }
+  .custom-navbar{
+    padding:8px 10px!important;
+  }
+  .custom-navbar .navbar-nav .nav-link,
+  .navbar-collapse .navbar-nav .nav-link{
+    font-size:0.9rem!important;
+    line-height:1.3!important;
+    padding-left:1rem!important;
+    padding-right:1rem!important;
+    padding-top:0.4rem!important;
+    padding-bottom:0.4rem!important;
+    transition:all 0.3s ease!important;
+    font-weight:500!important;
+  }
+  .custom-navbar .navbar-nav .nav-link:active,
+  .custom-navbar .navbar-nav .nav-link:hover,
+  .navbar-collapse .navbar-nav .nav-link:active,
+  .navbar-collapse .navbar-nav .nav-link:hover{
+    background-color:#ebf7fc!important;
+    color:#002654!important;
+    border-radius:8px!important;
+    transform:scale(1.05)!important;
+  }
+  .navbar-nav .nav-item{
+    margin:0!important;
+  }
+  
+  /* Ajustar la caja del chatbot para móviles */
+  .chatbot-placeholder {
+    width: 98% !important;
+    height: calc(100vh - 62px) !important; /* Altura completa menos el menú y espacios */
+    margin: 1px auto !important; /* 1px arriba y abajo, auto a los lados */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15) !important;
+  }
+  
+  /* Ajustar la sección del chatbot en móviles */
+  .chatbot-section {
+    padding-top: 58px !important; /* Espacio para el navbar */
+    padding-bottom: 0 !important;
+    height: 100vh !important;
+  }
+  
+  /* Ajustar contenedor */
+  .chatbot-section .container {
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+  
+  /* Ajustar las tarjetas de guías PDF en móviles */
+  .guia-card {
+    width: 90% !important;
+    max-width: 90% !important;
+    margin: 0 auto 20px auto !important;
+  }
+  
+  /* Ajustar scroll-margin para las secciones en móviles */
+  .separadormenuI {
+    scroll-margin-top: 56px !important; /* Justo debajo del menú */
+  }
+  
+  .separadormenuAg {
+    scroll-margin-top: 56px !important; /* Inicio de los botones */
+  }
+  
+  .separadormenuT {
+    scroll-margin-top: 56px !important; /* Inicio del fondo azul de tutoriales */
+  }
+  
+  .separadormenuD {
+    scroll-margin-top: 56px !important; /* Inicio de paso a paso */
+  }
+  
+  /* Hacer las imágenes de los botones más pequeñas en móviles */
+  a.botFacebook, a.botWhatsapp, a.botTutoriales, a.botCitasMedicas, a.botEmergencia, a.botConsulta {
+    background-size: 45px auto !important; /* Imágenes más pequeñas */
+  }
+}
+
+/* Botón flotante para regresar al inicio */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  background-color: #5bc0de; /* Celeste vibrante igual que el botón de play */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none; /* Oculto por defecto */
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(91, 192, 222, 0.3);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.back-to-top:hover {
+  background-color: #4a9bc7; /* Celeste más oscuro en hover */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(91, 192, 222, 0.4);
+}
+
+.back-to-top.show {
+  display: flex;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .back-to-top {
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    font-size: 16px;
+  }
+}
+
+.navbar-nav {
+  margin-left: 0 !important; /* Centrado para index2 */
+}
+.navbar-nav .nav-link {
+  /*font-weight: bold;*/
+  color: #3F3E3E;
+  position: relative;
+  transition: color 0.3s ease-in-out;
+  font-family: 'PoppinsR';
+  font-size: 1.1rem !important;
+  padding-left: 2rem !important;
+  padding-right: 2rem !important;
+  font-weight: 600 !important;
+}
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 3px;
+  background-color: #002654; /* Azul oscuro fuerte */
+  transition: width 0.3s ease-in-out;
+}
+.navbar-expand-lg .navbar-nav .nav-link {
+  padding-right: 20px;
+  padding-left: 20px;
+}
+.navbar-nav .nav-link:hover {
+  color: #7167d0;
+}
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+.custom-toggler {
+  border: none;
+}
+.navbar-toggler-icon {
+  filter: invert(0);
+}
+/*  Estilos banner      */
+.container-fluid {
+  padding-right: 0;
+  padding-left: 0;
+}
+.custom-section {
+  background-color: var(--primary-color);
+  padding: 2rem;
+}
+.text-success {
+  color: var(--terciario-color) !important;
+  font-size: 5rem;
+  font-family: 'PoppinsB';
+}
+.text-white {
+  color: var(--secundario-color) !important;
+  font-size: 5rem;
+  font-family: 'PoppinsSB';
+}
+.text-resumen {
+  color: #454544 !important;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  line-height: 25px;
+  font-family: 'PoppinsL';
+}
+.centar_resumen {
+  max-width: 80%;
+}
+@media (min-width: 768px) {
+  .custom-section {
+    padding: 4rem 4rem 2rem 4rem;
+  }
+}
+@media (max-width: 768px) {
+	
+.espacioTop{
+	
+margin-top:180px	
+}
+  .separadorI {
+    scroll-margin-top: 500px; 
+   
+  }
+  .separadormenuAg {
+    scroll-margin-top: 360px;
+  }
+  .separadormenuB {
+    scroll-margin-top: 350px;
+  }
+  .separadormenuE {
+    scroll-margin-top: 450px !important;
+  }
+  .separadormenuT {
+    scroll-margin-top: 370px;
+  }
+  .separadormenuD {
+    scroll-margin-top: 380px;
+  }
+ 
+  .custom-navbar {
+    padding: 20px 10px; /* Padding superior e inferior de 80px */
+  }
+  .text-success {
+    font-size: 3.0rem;
+  }
+  .text-white {
+    color: var(--secundario-color) !important;
+    font-size: 3.0rem;
+    font-family: 'PoppinsSB';
+  }
+  .text-resumen {
+    font-size: 1.0rem;
+    letter-spacing: 2px;
+    line-height: 25px;
+    font-family: 'PoppinsL';
+  }
+  .centar_resumen {
+    max-width: 100%;
+  }
+}
+/*    ESTILOS REQUISITOS - REMOVIDOS (no utilizados)   */
+/*    ESTILO MONTOS     */
+.fondomontos {
+  background-color: rgba(197, 217, 240, 0.5);
+  min-height: 500px; /* O usa height: 100vh; si quieres que ocupe toda la pantalla */
+  display: flex;
+  flex-direction: column; /* Asegura que los hijos se coloquen en columna */
+  justify-content: center /* Distribuye el contenido */
+}
+.fondomontosborder {
+  flex-grow: 1; /* Ocupa el espacio disponible */
+  max-width: calc(100% - 10px); /* Resta 20px de cada lado */
+  margin: 0 auto; /* Centra el div dentro del contenedor */
+  justify-content: center; /* Centra horizontalmente */
+  border-top: 1px dashed #1D1D1B;
+  border-bottom: 1px dashed #1D1D1B;
+  padding: 0px;
+  text-align: center;
+  width: 95%;
+}
+.containerM {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+.leftM {
+  display: flex;
+  align-items: center;
+}
+.imageM {
+  width: 80px; /* Ajusta el tamaño de la imagen según sea necesario */
+  height: auto;
+  margin-right: 10px;
+}
+.titleM {
+  margin: 0;
+  font-size: 1.5em;
+}
+.separatorM {
+  width: 2px;
+  height: 50px; /* Ajusta la altura de la línea */
+  background-color: #000;
+  margin: 0 20px;
+}
+.rightM {
+  max-width: 800px;
+}
+.summaryM {
+  margin: 0;
+  text-align: left; /* Alineación a la izquierda */
+  color: #343460;
+}
+.h4M {
+  font-size: 1.2em;
+  letter-spacing: 0px;
+  font-family: 'PoppinsB';
+  color: #343460;
+}
+.linea-redondeada {
+  width: 100; /* Ancho de la línea */
+  height: 10px; /* Grosor de la línea */
+  background-color: #343460; /* Color de la línea */
+  border-radius: 50px; /* Bordes redondeados */
+}
+/* Media query para dispositivos móviles */
+@media (max-width: 768px) {
+  .containerM {
+    flex-direction: column; /* Cambiar a columna para móviles */
+    align-items: flex-start; /* Alinear a la izquierda */
+  }
+  .separatorM {
+    width: 100%; /* Extender la línea de separación al 100% */
+    height: 2px; /* Cambiar la altura de la línea */
+    margin: 10px 0; /* Añadir un poco de espacio */
+  }
+  .rightM {
+    max-width: 100%; /* Hacer que el texto ocupe todo el ancho disponible */
+    margin-top: 10px; /* Espacio entre la línea y el resumen */
+  }
+}
+/* como aplicar - REMOVIDO (no utilizado) */
+/* .fondoaplicarborder - REMOVIDO (no utilizado) */
+/* .seccionCA - REMOVIDO (no utilizado) */
+/* Clases no utilizadas - REMOVIDAS */
+
+
+
+.h4CABold {
+  font-size: 1.1em;
+  letter-spacing: 0px;
+  font-family: 'PoppinsSB';
+  color: #fff;
+}
+/* Eliminamos la regla vacía */
+.imgCA {
+  width: 28px;
+  height: 100%;
+}
+.separadorImg {
+  line-height: 40px
+}
+@media (max-width: 768px) {
+  .seccionCA {
+    width: 110%;
+  }
+  .imagen-superior {
+    width: 70%;
+    height: auto;
+  }
+  .h5CA {
+    font-size: 0.9em;
+    letter-spacing: 0px;
+    font-family: 'PoppinsR';
+    color: #fff;
+    text-decoration: none;
+  }
+  .h5CA:hover {
+    color: #C5D9F0;
+  }
+  .h4CABold {
+    font-size: 0.9em;
+    letter-spacing: 0px;
+    font-family: 'PoppinsSB';
+    color: #fff;
+  }
+  .h4CABold:hover {
+    color: #C5D9F0;
+  }
+  .contenidoB {
+    width: 280px;
+    margin-bottom: 5px;
+  }
+  .imgCA {
+    width: 25px;
+    height: 100%;
+  }
+  .imagen-superior {
+    left: 12%;
+    width: 80%;
+  }
+  .h3CA {
+    font-size: 2.5em;
+    letter-spacing: 0px;
+    font-family: 'PoppinsB';
+    color: #fff;
+    display: block;
+    padding-top: 10px;
+    line-height: 55px;
+    text-align: center
+  }
+  .separadorImg {
+    line-height: 200px
+  }
+}
+/* FINALIZACION */
+.containerF {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-left: 100px;
+}
+.contenedorSC {
+  overflow-y: scroll; /* Siempre visible */
+  max-height: 145px;
+}
+/* Asegura que el scrollbar esté siempre visible en Mac */
+.contenedorSC::-webkit-scrollbar {
+  width: 15px; /* Ancho de la barra de desplazamiento */
+  height: 15px; /* Alto de la barra de desplazamiento para scroll horizontal */
+}
+.contenedorSC::-webkit-scrollbar-thumb {
+  background-color: #525B64; /* Color del thumb (parte móvil) */
+  border-radius: 10px; /* Redondeo del thumb */
+  border: 3px solid #EDEFEF;
+}
+.contenedorSC::-webkit-scrollbar-track {
+  background-color: #EDEFEF; /* Color del track (parte fija) */
+  border-radius: 10px;
+}
+@media (max-width: 768px) {
+  .containerF {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 0px;
+    margin-top: 20px
+  }
+}
+/* DATOS CURIOSOS   */
+.imagen-superiorD {
+  position: absolute;
+  top: 10px;
+  right: -40px;
+  width: 25%;
+  height: auto;
+  z-index: 1;
+}
+.imagen-inferiorD {
+  position: absolute;
+  bottom: 50px;
+  right: 40px;
+  width: 25%;
+  height: auto;
+  z-index: 3
+}
+.h3F {
+  font-size: 2.5em;
+  letter-spacing: 0px;
+  font-family: 'PoppinsB';
+  color: #fff;
+  display: block;
+  padding-right: 100px;
+  padding-top: 50px;
+  line-height: 55px;
+}
+.separadorImgF {
+  line-height: 100px
+}
+@media (max-width: 768px) {
+  .imagen-inferiorD {
+    bottom: 50px;
+    right: 40px;
+    width: 80%;
+  }
+  .h3F {
+    font-size: 1.8em;
+    letter-spacing: -2px;
+    line-height: 30px;
+  }
+  .separadorImgF {
+    line-height: 450px
+  }
+}
+/*   DATOS CURIOSOS  */
+.datos-curiosos {
+  background: linear-gradient(to bottom, rgba(228, 236, 246, 1), 50%, rgba(244, 247, 251, 1) 50%); /* Fondo con opacidad en el blanco */
+  text-align: center;
+}
+.espacioTituloDC {
+  top: -4%;
+}
+@media (min-width: 769px) and (max-width: 1366px) {
+  .espacioTituloDC {
+    top: -3%;
+  }
+}
+.custom-list {
+  list-style: none;
+  padding: 50px 200px;
+  margin: 0;
+}
+.custom-list li {
+  padding: 20px 20px 20px 30px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.custom-list li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background-color: #7167D0;
+  border-radius: 50%;
+  position: absolute;
+  left: 10px;
+  top: 32px;
+  transform: translateY(-50%);
+}
+.custom-list li span {
+  display: block;
+  padding-left: 20px;
+}
+/* Borde dashed sin ocupar la viñeta */
+.custom-list li::after {
+  content: "";
+  position: absolute;
+  left: 30px; /* Ajustamos para que el borde inicie después de la viñeta */
+  bottom: 0;
+  width: calc(100% - 30px); /* Evita que el borde cruce la viñeta */
+  height: 2px;
+  border-bottom: 2px dashed rgba(113, 103, 208, 0.4);
+}
+/* Media Query para pantallas más pequeñas */
+@media (max-width: 768px) {
+  .custom-list {
+    padding: 20px 40px;
+  }
+  .custom-list li {
+    padding: 15px 10px 15px 20px;
+    gap: 8px;
+  }
+  .custom-list li::before {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-list li::after {
+    width: calc(100% - 20px);
+  }
+}
+/* Media Query para pantallas muy pequeñas */
+@media (max-width: 480px) {
+  .custom-list {
+    padding: 10px 10px;
+  }
+  .custom-list li {
+    padding: 10px 5px 10px 20px;
+    gap: 5px;
+  }
+  .custom-list li::before {
+    width: 5px;
+    height: 5px;
+    top: 20px;
+  }
+  .custom-list li::after {
+    width: calc(100% - 15px);
+  }
+}
+/* Para móviles: la línea se mantiene arriba */
+@media (max-width: 767px) {
+  .espacioTituloDC {
+    top: -4%;
+  }
+}
+/* Preguntas Frecuentes */
+.contenedorPF {
+  background-color: var(--secundario-color);
+}
+.tituloPF {
+  /* Elimina márgenes extra */
+  color: #fff;
+  font-family: 'PoppinsB';
+  font-size: 1.6rem;
+  letter-spacing: -1px;
+}
+/* Quitar fondo y bordes predeterminados */
+.accordion-button {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 10px 0;
+}
+/* Bordes superior e inferior en cada opción */
+.accordion-item {
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  border-left: none;
+  border-right: none;
+}
+/* Cambiar el color del texto */
+.accordion-button {
+  color: black;
+  font-weight: bold;
+}
+/* Rotar el icono de Bootstrap cuando está abierto */
+.accordion-button::after {
+  transform: rotate(0deg);
+  transition: transform 0.3s ease;
+}
+.accordion-button:not(.collapsed)::after {
+  transform: rotate(180deg);
+}
+.accordion-button {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 10px 0;
+}
+/* Bordes superior e inferior en cada opción */
+.accordion-item {
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  border-left: none;
+  border-right: none;
+}
+/* Cambiar el color del texto */
+.accordion-button {
+  color: black;
+  font-weight: bold;
+}
+/* Rotar el icono de Bootstrap cuando está abierto */
+.accordion-button::after {
+  transform: rotate(0deg);
+  transition: transform 0.3s ease;
+}
+.accordion-button:not(.collapsed)::after {
+  transform: rotate(180deg);
+}
+.contAcordeon {
+  width: 60%;
+}
+@media (max-width: 767px) {
+  .contAcordeon {
+    width: 90%;
+  }
+}
+
+/***** BOTONES *****/
+
+/*****************/
+/*  BOTONES      */
+/*****************/
+
+/* Estilos botSD - REMOVIDOS (no utilizados) */
+
+/******************/
+
+/* Estilos para la sección del chatbot */
+
+
+
+.chatbot-section {
+    background: #002654 !important;
+    height: 100vh; /* Ocupa todo el alto visible */
+    padding-top: 150px; /* espacio superior por navbar fijo */
+    padding-bottom: 0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+/* Fuerza que el grid interno ocupe el alto disponible */
+.chatbot-section .container,
+.chatbot-section .row {
+    height: 100%;
+}
+
+/* Caja placeholder para el chatbot */
+.chatbot-placeholder{
+  background-color:#ffffff;
+  width:100%;
+  height:400px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.2);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:all 0.3s ease;
+}
+.chatbot-placeholder:hover{
+  box-shadow:0 12px 35px rgba(0,0,0,0.25);
+  transform:translateY(-2px);
+}
+
+/* Ajustes para tablets y laptops (768px a 1366px) - NO aplica en móviles */
+@media screen and (min-width:768px) and (max-width:1366px) and (max-height:768px){
+  .chatbot-section{
+    padding-top:185px!important;
+  }
+  .chatbot-section .container{
+    padding-top:0!important;
+  }
+  .chatbot-text-bienvenido{
+    font-size:2rem!important;
+    margin-bottom:5px!important;
+  }
+  .chatbot-text-organizar{
+    font-size:1.1rem!important;
+    margin:5px 0!important;
+  }
+  .chatbot-text-aqui{
+    font-size:1.5rem!important;
+    margin:10px 0 0 0!important;
+  }
+  .chatbot-text-overlay{
+    margin-bottom:15px!important;
+  }
+    
+    /* Reducir imagen del bot */
+    .floatig_image_chat {
+        max-width: 65% !important;
+        margin-left: 30px !important;
+    }
+    
+    /* Reducir altura de la caja blanca del chatbot */
+    .chatbot-placeholder {
+        height: 320px !important;
+    }
+}
+
+.chatbot-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 8rem;
+}
+
+.chatbot-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.chatbot-left {
+    /* flex: 1; - Removido para permitir que Bootstrap controle el ancho */
+    max-width: none; /* Removido para permitir que Bootstrap controle el ancho */
+   
+}
+
+.chatbot-right {
+    /* flex: 1; - Removido para permitir que Bootstrap controle el ancho */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 0; /* Alinear con el top del bloque derecho */
+}
+
+.chat-window {
+    
+    border-radius: 10px;
+    padding: 1rem;
+    width: 100%;
+    height: auto;
+  
+   
+    
+}
+
+.logo-izybot {
+    max-width: 300px;
+    margin-bottom: 0rem;
+}
+
+.chatbot-image {
+    width: 10% !important; /* Imagen aún más grande */
+    display: block;
+    height: auto;
+    position: relative;
+}
+
+/* ===== ESTILOS PARA TEXTOS SOBRE LA IMAGEN DEL BOT ===== */
+.chatbot-image-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.chatbot-text-overlay {
+    position: relative;
+    text-align: center;
+    z-index: 10;
+    margin-bottom: 20px;
+}
+
+.chatbot-text-bienvenido {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #b1d8e5;
+    margin: 0;
+    line-height: 1.2;
+    font-family: 'PoppinsB', sans-serif;
+}
+
+.chatbot-text-organizar {
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: white;
+    margin: 10px 0;
+    line-height: 1.3;
+    font-family: 'PoppinsR', sans-serif;
+}
+
+.chatbot-text-aqui {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff800;
+    margin: 15px 0 0 0;
+    line-height: 1.2;
+    font-family: 'PoppinsB', sans-serif;
+    text-transform: uppercase;
+}
+
+.info-image {
+    max-width: 80%;
+    height: auto;
+    margin-top: -2rem;
+}
+
+/* Estilos responsive */
+@media (max-width: 768px) {
+    /* Reseteo completo para móviles */
+    body {
+        overflow-x: hidden;
+    }
+    
+    /* Estilo específico para el chatbot en móviles */
+    .chatbot-section {
+        background: #261f47;
+        padding-top: 80px; /* Aumentamos el padding superior para que no tape el menú */
+        padding-bottom: 0; /* Sin padding inferior */
+        margin: 0;
+        position: relative;
+        min-height: auto;
+        height: auto;
+        width: 100%;
+        overflow: visible;
+        border-bottom: none; /* Eliminamos cualquier borde */
+    }
+    
+    /* Ocultamos elementos innecesarios en móviles */
+    .chatbot-right, .logo-izybot {
+        display: none !important;
+    }
+    
+    /* Ajustes para la ventana del chat - SOLUCIÓN PARA EL CORTE */
+    .chat-window {
+        height: 600px !important; /* Aumentamos aún más la altura para que se vea completo y no se monten los botones */
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        border: none;
+        border-radius: 0;
+       
+    }
+    
+    /* Ajustes para el contenedor del chatbot */
+    .chatbot-left {
+        width: 100% !important;
+        max-width: 100% !important;
+      flex: 0 0 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border: none !important;
+    }
+    
+    /* Contenedores principales */
+    .container, .container-fluid {
+        padding: 0;
+        margin: 0;
+        max-width: 100%;
+    }
+    
+    .row {
+        margin: 0;
+        width: 100%;
+    }
+    
+    /* Sección de botones específicamente - Aseguramos que esté pegada al chatbot */
+    .botones-section, section[style*="background: #cbcadd"] {
+        padding: 15px 0;
+        margin: 0;
+        background: #cbcadd !important;
+        border-top: none; /* Eliminamos cualquier borde */
+    }
+    
+    section[style*="background: #cbcadd"] .container {
+        padding: 0 15px !important;
+    }
+    
+    /* Ajustes para los botones */
+    .botFacebook, .botWhatsapp, .botConsulta, .botCitasMedicas {
+        margin: 5px auto;
+        background-size: contain !important;
+    }
+    
+    /* Ajustes para el resto de secciones */
+    #requisitos, #montos, #comoAplicar, #finalizacion, #datosCuriosos, #PF, #documentos {
+        margin-top: 0 !important;
+        padding-top: 20px !important;
+    }
+}
+/* Clase base para los botones antes de animarse */
+.fade-in {
+  opacity: 0;
+  transform: scale(0.98);
+  visibility: hidden;
+}
+
+/* Clase que se añade cuando el botón es visible */
+.fade-in.visible {
+  visibility: visible;
+  animation: subtleFadeIn 0.8s ease-out forwards;
+}
+
+@keyframes subtleFadeIn {
+  0% {
+    opacity: 0.4; /* Comenzar con una visibilidad media */
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeFromLeft {
+  0% {
+    opacity: 0.2;
+    transform: translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeFromRight {
+  0% {
+    opacity: 0.2;
+    transform: translateX(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Clases para aplicar los diferentes efectos - inicialmente invisibles */
+.fade-in {
+  opacity: 0.4;
+}
+
+.fade-from-left {
+  opacity: 0;
+  transform: translateX(-30px);
+  transition: opacity 1.2s ease-out, transform 1.2s ease-out;
+}
+
+.fade-from-right {
+  opacity: 0;
+  transform: translateX(30px);
+  transition: opacity 1.2s ease-out, transform 1.2s ease-out;
+}
+
+/* Clases que se aplican cuando el elemento es visible */
+.fade-in.visible {
+  animation: subtleFadeIn 1.2s ease-in-out forwards;
+}
+
+.fade-from-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-from-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Retrasos escalonados más espaciados para los botones */
+.delay-100.visible {
+  animation-delay: 0.2s;
+}
+
+.delay-200.visible {
+  animation-delay: 0.6s;
+}
+
+.delay-300.visible {
+  animation-delay: 1.0s;
+}
+
+.delay-400.visible {
+  animation-delay: 1.4s;
+}
+
+/* Hover effect más suave para los botones */
+a.botFacebook:hover, 
+a.botWhatsapp:hover, 
+a.botConsulta:hover, 
+a.botCitasMedicas:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease-out;
+}
+
+.botones-grid{
+  display:flex;
+  flex-wrap:nowrap;
+  gap:25px;
+  justify-content:center;
+  align-items:stretch;
+}
+a.botFacebook,a.botWhatsapp,a.botConsulta,a.botCitasMedicas,a.botEmergencia{
+  background-color:#f5f5f4;
+  color:#002654;
+  border-radius:15px;
+  flex:1 1 0;
+  min-width:180px;
+  max-width:250px;
+  min-height:130px;
+  display:flex;
+  align-items:center;
+  transition:all 0.3s ease;
+  padding:20px 20px;
+  text-decoration:none;
+  box-shadow:0 4px 15px rgba(0,0,0,0.2);
+  overflow:hidden;
+  box-sizing:border-box;
+  background-repeat:no-repeat;
+  background-position:right 15px center;
+  background-size:60px auto;
+}
+
+.bot-content{
+  width:70%;
+}
+a.botEmergencia{
+  background-image:url('../images/bot_emergencia.png');
+}
+
+a.botCitasMedicas{
+  background-image:url('../images/bot_citas.png');
+}
+a.botWhatsapp{
+  background-image:url('../images/bot_whatsapp.png');
+}
+a.botFacebook{
+  background-image:url('../images/bot_facebook.png');
+}
+a.botConsulta{
+  background-image:url('../images/bot_consulta.png');
+}
+a.botFacebook:hover,a.botWhatsapp:hover,a.botConsulta:hover,a.botCitasMedicas:hover,a.botEmergencia:hover{
+  background-color:#ebf7fc;
+  transform: translateY(-5px); /* Sube 5px igual que las guías */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* Sombra más marcada en hover */
+}
+
+/* Efecto al hacer click en los botones - presiona hacia abajo */
+a.botFacebook:active, a.botWhatsapp:active, a.botConsulta:active, a.botCitasMedicas:active, a.botEmergencia:active {
+  transform: translateY(0px) scale(0.98) !important; /* Vuelve a posición normal y se reduce ligeramente */
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2) !important; /* Sombra intermedia */
+}
+
+/* Estilos para el texto de los botones */
+.bot-text {
+  text-align: left;
+  font-family: 'PoppinsR', sans-serif;
+  font-weight: 400;
+  font-size: 1rem; /* Texto más pequeño */
+  line-height: 1.3;
+}
+
+.bot-text .first-word {
+  font-weight: 400; /* Primera palabra sin negrilla */
+  display: block;
+  margin-bottom: 3px;
+}
+
+.bot-text .second-line {
+
+  font-family: 'PoppinsSB';
+  font-size: 1.0rem; /* Ajustado para botones más pequeños */
+  display: block;
+}
+
+.bot-text .tercer-line {
+
+  font-family: 'PoppinsSB';
+  font-size: 1.4rem; /* Ajustado para botones más pequeños */
+  display: block;
+}
+
+
+
+/* ========== SECCIÓN GUÍAS PASO A PASO ========== */
+
+/* Título de la sección */
+.guias-titulo,
+h2.guias-titulo {
+    font-size: 2.5rem !important;
+    font-weight: bold !important;
+    color: #002654 !important; /* Azul oscuro - sobrescribe el rosa */
+    font-family: 'PoppinsB', sans-serif !important;
+    margin-bottom: 50px;
+}
+
+/* Contenedor grid para las guías */
+.guias-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+/* Tarjetas de guías */
+.guia-card {
+    background-color: #ffffff;
+    border: 3px solid #002654; /* Borde azul */
+    border-radius: 20px; /* Esquinas redondeadas */
+    flex: 1 1 300px;
+    min-width: 280px;
+    max-width: 350px;
+    padding: 40px 30px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.guia-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border-color: #004080; /* Azul más oscuro en hover */
+}
+
+/* Contenedor de imagen */
+.guia-imagen {
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.guia-imagen img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* Texto de las guías */
+.guia-texto {
+    font-size: 1.3rem; /* 2 puntos más grande */
+    font-weight: 600;
+    color: #002654; /* Azul oscuro */
+    font-family: 'PoppinsSB', sans-serif; /* Poppins SemiBold */
+    line-height: 1.4;
+}
+
+/* Responsive para guías */
+@media (max-width: 768px) {
+    .guias-grid {
+        gap: 25px;
+    }
+    
+    .guia-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+        padding: 30px 25px;
+    }
+    
+    .guia-imagen img {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .guia-texto {
+        font-size: 1.15rem; /* Más grande también en móvil */
+    }
+}
+
+/* Media queries para diferentes tamaños de pantalla */
+@media (max-width: 1200px) {
+  .botones-grid {
+    gap: 12px;
+  }
+  
+  a.botFacebook, a.botWhatsapp, a.botConsulta, a.botCitasMedicas, a.botEmergencia {
+    min-width: 160px;
+    max-width: 220px;
+    min-height: 120px;
+    padding: 18px 15px;
+    background-size: 55px auto;
+  }
+  
+  .bot-text {
+    font-size: 0.8rem;
+  }
+  
+  .bot-text .second-line {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .botones-grid {
+    flex-wrap: wrap; /* Permitir wrap en tablets pequeñas */
+    gap: 12px;
+  }
+
+  a.botFacebook, a.botWhatsapp, a.botConsulta, a.botCitasMedicas, a.botEmergencia {
+    flex: 1 1 calc(50% - 12px); /* 2 columnas en tablet/móvil */
+    min-width: 150px;
+    max-width: 100%;
+    min-height: 110px;
+    padding: 16px 18px;
+    background-size: 55px auto;
+    background-position: right 12px center;
+  }
+  
+  .bot-text {
+    font-size: 0.8rem;
+  }
+  
+  .bot-text .second-line {
+    font-size: 0.95rem;
+  }
+  
+  .bot-content {
+    width: 65%;
+  }
+}
+
+@media (max-width: 480px) {
+  .botones-grid {
+    flex-direction: column; /* Columna vertical en móvil */
+    gap: 12px;
+  }
+
+  a.botFacebook, a.botWhatsapp, a.botConsulta, a.botCitasMedicas, a.botEmergencia {
+    flex: 1 1 100%; /* 1 columna en móvil pequeño */
+    min-width: 100%;
+    max-width: 100%;
+    min-height: 100px;
+    padding: 16px 18px;
+    background-size: 55px auto;
+    background-position: right 15px center;
+  }
+  
+  .bot-text {
+    font-size: 0.85rem;
+  }
+  
+  .bot-text .second-line {
+    font-size: 1.0rem;
+  }
+  
+  .bot-content {
+    width: 65%;
+  }
+}
+
+
+/*****  TITULOS *****/
+
+
+.cel1{
+
+width: 18%; padding-left: 10px;	
+}
+
+.cel2{
+
+width: 82%; padding-left: 10px;
+	
+}
+
+
+@media (max-width: 768px) {
+	.cel1{
+
+width: 5%; padding-left: 10px;	
+}
+
+.cel2{
+
+width: 90%; padding-left: 10px;
+	
+}
+	
+}
+
+/* Estilos para la lista de beneficios */
+.lista-beneficios {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  margin-left: 50px;
+}
+
+.lista-beneficios li {
+  position: relative;
+  padding: 0px 0 0px 20px;
+  margin-bottom: 10px;
+  color: #343460;
+  font-family: 'PoppinsR';
+  font-size: 1.4em;
+  text-align: left;
+  /*border-bottom: 1px dashed rgba(233, 51, 127, 0.3);*/
+}
+
+.lista-beneficios li:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  background-color: #261f47;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .lista-beneficios {
+    padding: 0 15px;
+  }
+  
+  .lista-beneficios li {
+    font-size: 1em;
+    padding: 8px 0 8px 25px;
+  }
+  
+  .lista-beneficios li:before {
+    width: 6px;
+    height: 6px;
+  }
+}
+
+/* Estilos para la sección de especialidades médicas */
+.especialidades-medicas {
+  background-color: #2D2B4E;
+  color: white;
+  overflow: hidden;
+  min-height: 800px;
+  padding-top: 60px;
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  z-index: 1;
+}
+
+.especialidades-medicas .container-fluid {
+  padding-top: 40px;
+}
+
+.especialidades-medicas h2 {
+  font-size: 2.5rem;
+  line-height: 1.3;
+  color: white !important;
+}
+
+.text-accent {
+  color: #e9337f !important;
+}
+
+.floating-image {
+  max-width: 45%;  /* Reducido aún más */
+  animation: float 3s ease-in-out infinite;
+  margin-top: 1rem;
+  margin-left: auto;  /* Mover más a la derecha */
+  margin-right: 2rem;  /* Espacio a la derecha */
+
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+
+
+.floatig_image_chat {
+  max-width: 90%;  /* Reducido aún más */
+  animation: float1 3s ease-in-out infinite;
+  margin-top: 1rem;
+  margin-left: 50px;  /* Mover más a la izquierda para centrar con el texto */
+  margin-right: auto;  /* Espacio a la derecha */
+  
+  
+}
+
+@keyframes float1 {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+
+
+.especialidades-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.especialidades-lista li {
+  position: relative;
+  padding: 2px 0 2px 30px;  /* Aumentado el padding izquierdo para las viñetas más grandes */
+  font-size: 1.4rem;
+  margin-bottom: 1.2rem;
+  line-height: 1.2;
+}
+
+.especialidades-lista li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 15px;  /* Viñetas más grandes */
+  height: 15px;
+  /* Imagen removida - no existe en el proyecto */
+  background-color: #002654;
+  background-size: contain;
+}
+
+@media (max-width: 768px) {
+  .especialidades-medicas h2 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .floating-image {
+    max-width: 35%;  /* Reducido en móviles */
+    margin: 0.5rem auto;  /* Centrado en móviles */
+  }
+
+  .especialidades-lista {
+    padding: 0 20px;
+    margin-bottom: 2rem;
+  }
+
+  .especialidades-lista li {
+    font-size: 1.1rem;
+    padding: 2px 0 2px 25px;
+    margin-bottom: 2px;
+  }
+
+  .especialidades-lista li::before {
+    width: 12px;  /* Viñetas más grandes en móvil también */
+    width: 8px;
+    height: 8px;
+  }
+}
+
+#especialidades {
+  scroll-margin-top: 180px;
+  scroll-behavior: smooth;
+  padding-top: 120px;
+}
+
+@media (max-width: 768px) {
+  #especialidades {
+    scroll-margin-top: 200px;
+    padding-top: 150px;
+  }
+}
+
